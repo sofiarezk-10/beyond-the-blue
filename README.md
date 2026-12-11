@@ -89,4 +89,4 @@ Keep looking up.
 
 Explore the universe with the complete book!
 
-[🌌 Read the Book (Free)]((https://drive.google.com/file/d/1F4rh6dqi2v8OQPtjq0hA1SGd2Yr7j93K/view?usp=sharing))
+[🌌 Read the Book (Free)](https://drive.google.com/file/d/1F4rh6dqi2v8OQPtjq0hA1SGd2Yr7j93K/view?usp=sharing)
